@@ -1,0 +1,121 @@
+{
+  "secrets": {
+    "joseph": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "bakang": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "robot": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "gerald": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "pichie": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "clarissa": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "jenalyn": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "charles": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "erika": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "may": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "sherel": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    },
+    "tata": {
+      "password": "secret",
+      "profile": "default",
+      "disabled": false
+    }
+  },
+  "active_sessions": {
+    "joseph": {
+      "ip": "10.10.10.2",
+      "uptime": "2h14m",
+      "rxMbps": 24.5,
+      "txMbps": 8.2
+    },
+    "bakang": {
+      "ip": "10.10.10.3",
+      "uptime": "1h08m",
+      "rxMbps": 18.4,
+      "txMbps": 5.7
+    },
+    "robot": {
+      "ip": "10.10.10.4",
+      "uptime": "4h32m",
+      "rxMbps": 36.1,
+      "txMbps": 12.0
+    },
+    "gerald": {
+      "ip": "10.10.10.5",
+      "uptime": "52m",
+      "rxMbps": 12.8,
+      "txMbps": 3.9
+    },
+    "pichie": {
+      "ip": "10.10.10.6",
+      "uptime": "3h19m",
+      "rxMbps": 29.2,
+      "txMbps": 9.4
+    },
+    "clarissa": {
+      "ip": "10.10.10.7",
+      "uptime": "1h45m",
+      "rxMbps": 15.6,
+      "txMbps": 4.8
+    },
+    "jenalyn": {
+      "ip": "10.10.10.8",
+      "uptime": "27m",
+      "rxMbps": 21.0,
+      "txMbps": 7.1
+    }
+  },
+  "wan_links": [
+    {
+      "interface": "ether1-wan",
+      "ispName": "Simulated Fiber WAN",
+      "isUp": true,
+      "baseLatencyMs": 14.0,
+      "latencyMs": 17,
+      "baseRxMbps": 85.0,
+      "rxMbps": 64.6,
+      "baseTxMbps": 40.0,
+      "txMbps": 48.2
+    }
+  ]
+}
