@@ -110,12 +110,12 @@
       "interface": "ether1-wan",
       "ispName": "Simulated Fiber WAN",
       "isUp": true,
-      "baseLatencyMs": 14.0,
-      "latencyMs": 17,
+      "baseLatencyMs": 14,
+      "latencyMs": 18,
       "baseRxMbps": 85.0,
-      "rxMbps": 64.6,
+      "rxMbps": 92.9,
       "baseTxMbps": 40.0,
-      "txMbps": 48.2
+      "txMbps": 32.7
     }
   ]
 }
